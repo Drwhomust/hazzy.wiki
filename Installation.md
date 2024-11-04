@@ -7,7 +7,7 @@ Hazzy can be installed on many different devices. And sometimes it can be compli
 
 3. Move the extract contents to a place where you can safety store the files. I recommend putting it on the `C:\` drive like for example `C:\hazzy\` and it will work. But any place that is safe will be good enough.
 
-**Quick note: made sure the place where the files are stored have read and write permission or else you won't be able to save**
+> Quick note: made sure the place where the files are stored have read and write permission or else you won't be able to save
 
 4. Go inside the files and find a file called `Game.exe` and run it
 
@@ -15,7 +15,7 @@ Hazzy can be installed on many different devices. And sometimes it can be compli
 
 # MacOS
 
-**Note: if you are using MacOS versions Big Sur or newer. Or have an apple silicon chip (like M1, M2, etc) then this game will crash a lot. It is not my fault sadly. It is because the game was made in RPGMaker MV and they have drop support for Mac a long time ago so I been trying my best to keep the crashing after that. It's been using custom code, different versions of node.js, and custom versions NW.js, please report any bugs and crashing to the issues page [here](https://github.com/nightcrawcode/hazzy/issues) and also send the logs. Thank you for reading this note!**
+> Note: if you are using MacOS versions Big Sur or newer. Or have an apple silicon chip (like M1, M2, etc) then this game will crash a lot. It is not my fault sadly. It is because the game was made in RPGMaker MV and they have drop support for Mac a long time ago so I been trying my best to keep the crashing after that. It's been using custom code, different versions of node.js, and custom versions NW.js, please report any bugs and crashing to the issues page [here](https://github.com/nightcrawcode/hazzy/issues) and also send the logs. Thank you for reading this note!
 
 1. Download the game from the itch page [here](https://drnightcrawler.itch.io/hazzy)
 
