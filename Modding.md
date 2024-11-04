@@ -33,6 +33,7 @@ To edit the custom code you first need the following:
 * [.NET (sdks)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * [.NET (runtime)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * [Git](https://git-scm.com/) or if you prefer a gui [Github Desktop](https://desktop.github.com/download/)
+* And a code Editor (I recommend [VS code](https://code.visualstudio.com/))
 
 once you have all of them downloaded do the following
 
