@@ -34,3 +34,26 @@ Hazzy can be installed on many different devices. And sometimes it can be compli
 3. Open the contents and click on `game.desktop` and wait 2-5 minutes to load.
 
 4. Hazzy should be running
+
+# Smart phones
+There are two different ways to install the game depending on your OS. You may need a RPGMaker player
+
+## iPhone
+1. Download the game here [here](https://drnightcrawler.itch.io/hazzy)
+
+2. Extract it
+
+3. Run the file called `index.html`
+
+## Android
+1. Download the game [here](https://drnightcrawler.itch.io/hazzy) and also download [this RPGMaker Player](https://play.google.com/store/apps/details?id=net.miririt.maldivesplayer)
+
+2. Extract the files and move it to the root of the phone
+
+3. In Maldives press "add new game" go to the root of the phone open up the hazzy folder and press "use this folder" once you see the `index.html` file
+
+4. Run it and make sure touch control are enable
+
+Here is a video of you are confused of how to do it:
+
+https://pileshare.com/u/wbvrqa05
