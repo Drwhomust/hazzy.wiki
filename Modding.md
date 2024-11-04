@@ -4,9 +4,11 @@ Hazzy is open for modders. You can mod the game how ever you want! want to make 
 There are some ground rules tho, these ground rules apply if you are going to make a mod or a fan game using hazzy's code
 
 * Give proper credit
-* No NSFW
+* No NSFW or sexual type of mods or fan games
 * No stealing KP team assest's
 * don't make everything you "make" yours and not credit anyone
+
+> If you get caught making breaking the rules the game will be taken down by either the KP team (they enforce similar rules on their copyright) or by Drwhomust
 
 Now that is out of the way, lets get started
 
