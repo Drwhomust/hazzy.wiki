@@ -1,13 +1,14 @@
 # Welcome to the Hazzy Wiki
 
-This is the offical Wiki for the Undertale/Kaiju paradise Fangame Hazzy
+This is the official Wiki for the Undertale/Kaiju paradise Fangame, Hazzy!
 
-You will be able to find lore, charaters info, how to install hazzy on `[insert some absurd device here]`, and more!
+This is a wiki for the game that includes 2 things. The game lore, character info, maps, etc. And the other half is used for the technical side like installation on devices, how to open the project on RPGMaker, and how to edit the code and mod the game!
 
 The wiki has some rules which you can read [here](https://github.com/nightcrawcode/hazzy?tab=readme-ov-file#wiki-rules) but overall feel free to read about stuff on the Wiki, And also note that This Wiki is not cannon to Changed, KP, or Undertale. just hazzy only
 
 ## Some useful Links
+here are some links to some stuff about this project.
 
-## Some cool links
+Game page: https://drnightcrawler.itch.io/hazzy
 
-### How to install on [Device] Guides
+Hazzy's discord: https://discord.gg/QWyENuCbtb
