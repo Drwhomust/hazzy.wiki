@@ -6,7 +6,7 @@ There are some ground rules tho, these ground rules apply if you are going to ma
 * Give proper credit
 * No NSFW
 * No stealing KP team assest's
-* don't make everything you "make" yours
+* don't make everything you "make" yours and not credit anyone
 
 Now that is out of the way, lets get started
 
