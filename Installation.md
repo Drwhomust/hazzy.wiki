@@ -29,9 +29,9 @@ Hazzy can be installed on many different devices. And sometimes it can be compli
 
 1. Download the game from the itch page [here](https://drnightcrawler.itch.io/hazzy)
 
-2. Extract the `.zip` using your favorite zip extractor
+2. Extract the `.tar.gz` using your favorite extractor
 
-3. Open the contents and click on `game.desktop` and wait 2-5 minutes to load.
+3. Open the contents and click on `nw` and wait 2-5 minutes to load.
 
 4. Hazzy should be running
 
