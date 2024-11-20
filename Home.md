@@ -15,4 +15,3 @@ Hazzy's discord: https://discord.gg/QWyENuCbtb
 
 # Credits for wiki
 Most of this wiki was wrote by the dev [Drwhomust](https://github.com/nightcrawcode)
-> Anyone who edited this wiki put or name under here:
