@@ -1,3 +1,7 @@
+# NOTE: WIKI IS STILL BEING WORKED ON, SOME CONTENT MAY SHOW FALSE INFO OR IS NOT AVABALE YET!
+
+***
+
 # Welcome to the Hazzy Wiki
 
 This is the official Wiki for the Undertale/Kaiju paradise Fangame, Hazzy!
