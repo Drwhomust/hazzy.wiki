@@ -1,5 +1,10 @@
-# NOTE: THIS WIKI IS BEING REWORKED FOR V0.3!!
-# ALL INFO IS OUTDATED!!
+> [!IMPORTANT]  
+> Please note (from the dev themself) the wiki is being reworked as v0.3 is coming out soon and it comes with a whole new lore set
+> new sprites, new maps, and a new engine. Due to it all the current info on this wiki is outdated and will be fixed once
+> v0.3 fully comes out! Until then please don't take all info on this wiki into account **especially** all info about the game's code
+> how it works, how to make custom builds, etc. Thanks!
+>
+> ![](https://static.wikitide.net/kaijuparadiseofficialwiki/thumb/6/60/WikitWIPicon.png/210px-WikitWIPicon.png)
 
 ***
 
