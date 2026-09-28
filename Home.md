@@ -10,18 +10,26 @@
 
 # Welcome to the Hazzy Wiki
 
-This is the official Wiki for the Undertale/Kaiju paradise Fangame, Hazzy!
+This is the official Wiki for the [Undertale](https://undertale.com/) and [Kaiju paradise](https://www.roblox.com/games/6456351776/) Fangame, Hazzy!
 
-This is a wiki for the game that includes 2 things. The game lore, character info, maps, etc. And the other half is used for the technical side like installation on devices, how to open the project on RPGMaker, and how to edit the code and mod the game!
+This wiki is here to provide all the information for game both lore, fandom, and code wise!
 
-The wiki has some rules which you can read [here](https://github.com/nightcrawcode/hazzy?tab=readme-ov-file#wiki-rules) but overall feel free to read about stuff on the Wiki, And also note that This Wiki is not cannon to Changed, KP, or Undertale. just hazzy only
+So basically, this "Wiki" is split in two parts!
 
-## Some useful Links
-here are some links to some stuff about this project.
+# The game's content
 
-Game page: https://drnightcrawler.itch.io/hazzy
+Just like any other wiki for a video game. This side provides all the lore, game content, hidden secrets, and much much more!
 
-Hazzy's discord: https://discord.gg/QWyENuCbtb
+you can get started reading here!
 
-# Credits for wiki
-Most of this wiki was wrote by the dev [Drwhomust](https://github.com/nightcrawcode)
+# Game's code/Documentation
+
+If you are planning to use hazzy's code for your own project (Like make your own fandom for a goo game, or just make a random mod)
+
+This side of the wiki provides it for you everything the code can do!
+
+> Please note!
+> It is **HEAVILY** recommended to read [Love2D](https://www.love2d.org/wiki/Main_Page)'s wiki as it's the game engine hazzy uses
+> and you need to know all the APIs and lua syntax in order to read the code!
+
+You can get started reading here
